@@ -164,6 +164,15 @@ main {
   flex: 1;
 }
 
+.text-left p + p {
+  margin-top: 1em;
+}
+
+.small-heading h1,
+.small-heading h2 {
+  font-size: 1.25rem;
+}
+
 .tabs-box {
   flex: 1.15;
 }
